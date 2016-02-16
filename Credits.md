@@ -1,5 +1,3 @@
-##Credits
-
 ###PHPPre 0.1.x Development
 
   - Maciej Trynkowski <maciej.trynkowski@miltar.pl>
