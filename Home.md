@@ -1,6 +1,6 @@
 ##Table of Contents
 * [[Introduction|Introduction]]
-* [[Instalation|Instalation]]
+* [[Installation|Installation]]
 * [[Usage|Usage]]
   * [[Atributes|Atributes]]
 * [[License|License]]
