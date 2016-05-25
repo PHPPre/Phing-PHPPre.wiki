@@ -2,7 +2,7 @@
 * [[Introduction|Introduction]]
 * [[Installation|Installation]]
 * [[Usage|Usage]]
-  * [[Atributes|Atributes]]
+  * [[Attributes|Attributes]]
 * [[Directives|Directives]]
   * [[Including files|Including Files]]
   * [[Messages|Messages]]
