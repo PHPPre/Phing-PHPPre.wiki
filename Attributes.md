@@ -5,14 +5,14 @@ Parameter     |Required | Type   | Value                      | Default value
 lineSeparator | No      | String |  `CR` `LF` `CRLF`          |`LF`
 outputMode    | No      | String | `REMOVE` `CLEAR` `COMMENT` |`REMOVE`
 
-##lineSeparator
+## lineSeparator
 Enforces specified line separator in the output files.
 
 * **CR** - MACOS
 * **LF** - Linux/Unix
 * **CRLF** - Windows
 
-##outputMode
+## outputMode
 
 ### Remove
 When outputMode attribute is set to _remove_, PHPPre will remove every line with preprocessor directive. It will also do the same with line within conditional directive's branch, which condition was false. Line numbers don't correspond to source code lines before preprocessing.
