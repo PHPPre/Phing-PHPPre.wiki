@@ -14,7 +14,7 @@ Enforces specified line separator in the output files.
 
 ##outputMode
 
-###Remove
+### Remove
 When outputMode attribute is set to _remove_, PHPPre will remove every line with preprocessor directive. It will also do the same with line within conditional directive's branch, which condition was false. Line numbers don't correspond to source code lines before preprocessing.
 
 **Examples**
@@ -40,7 +40,7 @@ After preprocessing lines have been removed from source:
 > **Note:** This method is recommended for production source code.
 
 
-###Clear
+### Clear
 
 When outputMode attribute is set to _clear_, PHPPre will clear every line with preprocessor directive. It will also do the same with line within conditional directive's branch, which condition was false. Line numbers correspond to source code lines before preprocessing.
 
@@ -69,7 +69,7 @@ After preprocessing lines have been cleared from source code:
 ```
 > **Note:** This method is recommended for testing and development.
 
-###Comment
+### Comment
 
 When outputMode attribute is set to _comment_, PHPPre will comment every line with preprocessor directive. It will also do the same with line within conditional directive's branch, which condition was false. Line numbers correspond to source code lines before preprocessing. In addition preprocessor directives are visible.
 
